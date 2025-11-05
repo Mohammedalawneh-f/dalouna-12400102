@@ -1,0 +1,321 @@
+
+/* 
+ css/styles.css 
+ Student Name: mohammad
+ Student Id: 12400102
+*/
+
+:root {
+    --bg: #faf7f2;
+    --text: hwb(0 12% 88%);
+    --muted: #6b6b6b;
+    --brand: #216869;
+    --brand-2: #49a078;
+    --card: #ffffff;
+    --border: #e9e3db;
+}
+
+
+body {
+    margin: 0;
+    font-family: "Rubik", sans-serif, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.6;
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Rubik", sans-serif;
+  background-color: #faf7f2;
+  color: #2e2d2b;
+  line-height: 1.6;
+}
+
+/* ===== Header ===== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  padding: 1rem 5%;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+header h1 {
+  color: var(--brand);
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav a {
+  text-decoration: none;
+  color:var(--brand);
+  font-weight: 500;
+
+}
+
+nav a:hover {
+  color: #6ec19d;
+}
+
+    /*                                <<<<<<<<<--the  Hero-->>>>> */
+main section:first-of-type {
+  background: url("../images/bg.jpg") ;
+  color: #fff;
+  text-align: center;
+  padding: 7rem 1rem;
+ 
+}
+
+main section:first-of-type::before {
+  content: "";
+ 
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+main section:first-of-type div {
+  
+  z-index: 1;
+  max-width: 700px;
+  margin: auto;
+}
+
+main section:first-of-type span {
+  background:var(--brand-2);
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
+main section:first-of-type h2 {
+  font-size: 2.4rem;
+  margin-top: 1rem;
+}
+
+main section:first-of-type p {
+  margin: 1rem 0 2rem;
+  font-size: 1.05rem;
+}
+
+main section:first-of-type a {
+  background: var(--brand);
+  color: #fff;
+  padding: 0.7rem 1.5rem;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight:200;
+ 
+}
+
+main section:first-of-type a:hover {
+  background: #0b623d;
+}
+
+
+.section-container {
+  padding: 3rem 5%;
+}
+
+.con {
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* the About  */
+#about > div > div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.card {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.card h3 {
+  color: var(--text);
+  margin-bottom: 1rem;
+}
+
+.textsh {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.but {
+  margin-top: 1rem;
+}
+
+.but p {
+  display: inline-block;
+  background: #e8f4ee;
+  color: #000000;
+  padding: 0.4rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  margin-right: 0.4rem;
+}
+
+/* the  Menu the  */
+#menu {
+  padding: 3rem 5%;
+}
+
+#menu h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #000000;
+}
+
+#menu .con {                 /* <<<<<---------------------مهم جدا -------------->*/
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.men {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.men h3 {
+  color: var(--text);
+  margin-bottom: 1rem;
+}
+
+.item {
+  margin-bottom: 0.7rem;
+}
+
+.item div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.item h4 {
+  font-size: 1rem;
+}
+
+.price {
+  font-weight: 600;
+  color: var(--brand);
+}
+
+.item p {
+  font-size: 0.9rem;
+  color:var(--muted);
+  margin-top: 0.2rem;
+}
+
+.note {
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-top: 1.5rem;
+  font-style: italic;
+}
+
+
+
+#menu hr{
+
+
+border-top: 1px dashed #000000;
+
+}
+
+
+/* the tabel hours ((((((((((((((((((((((((((((((((((((((((((((----->  */
+#hours {
+  padding: 3rem 5%;
+}
+
+#hours .con > div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+#hours h3 {
+  margin-bottom: 1rem;
+  color:var(--text);
+}
+
+#hours span {
+  display: inline-block;
+  min-width: 100px;
+  margin-right: 0.5rem;
+}
+
+#contact a {
+  color: var(--brand);
+  text-decoration: none;
+}
+
+#contact a:hover {
+  text-decoration: underline;
+}
+
+/* the find--us */
+#find-us {
+  padding: 3rem 5%;
+}
+
+#find-us .con > div {              /*  مهم   <<<<<<<<<<<<< -------------------------------------------*/
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  align-items: center;
+}
+
+#find-us img {
+  height:150px;
+  width: 535px;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* the footer ---> (the end) */
+footer {
+  background:var(--bg);
+  padding: 2rem 1rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #777;
+  border-top: 1px solid #eee;
+}
+
+footer span {
+  color: #0f8451;
+  font-weight: 500;
+}
+
+
+#hours hr{
+border-top: 1px dashed #000000;
+
+}
+
